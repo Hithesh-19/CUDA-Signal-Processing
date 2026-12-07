@@ -1,0 +1,8 @@
+Metric,Value
+Signals,200
+Samples per signal,5000
+Total samples,1000000
+Window size,5
+CPU time (ms),3.45798
+GPU kernel time (ms),0.022368
+Maximum absolute error,0
